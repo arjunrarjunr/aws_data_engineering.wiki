@@ -1,10 +1,10 @@
 # Properties of Data
-* Volume
-* Velocity
-* Variety
-* Veracity
-* Value
-* Variability
-* Visualization
-* Vulnerability
-* Volatility
+1. [Volume](https://github.com/arjunrarjunr/data_eng/wiki/Volume)
+1. [Velocity](https://github.com/arjunrarjunr/data_eng/wiki/Velocity)
+1. [Variety](https://github.com/arjunrarjunr/data_eng/wiki/Variety)
+1. [Veracity](https://github.com/arjunrarjunr/data_eng/wiki/Veracity)
+1. [Value](https://github.com/arjunrarjunr/data_eng/wiki/Value)
+1. [Variability](https://github.com/arjunrarjunr/data_eng/wiki/Variability)
+1. [Visualization](https://github.com/arjunrarjunr/data_eng/wiki/Visualization)
+1. [Volatility](https://github.com/arjunrarjunr/data_eng/wiki/Volatility)
+1. [Vulnerability](https://github.com/arjunrarjunr/data_eng/wiki/Vulnerability)
