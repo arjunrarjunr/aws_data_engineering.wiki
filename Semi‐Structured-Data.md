@@ -1,5 +1,5 @@
 # Definition: 
-* Data that is not as organized as structured data but has some level of structure in the form of tags, hierarchies, or other patterns.
+Data that is not as organized as structured data but has some level of structure in the form of tags, hierarchies, or other patterns.
 
 # Characteristics:
 
