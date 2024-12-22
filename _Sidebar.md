@@ -3,3 +3,4 @@
 * [Structured Data](https://github.com/arjunrarjunr/data_eng/wiki/Structured-Data)
 * [Unstructured Data](https://github.com/arjunrarjunr/data_eng/wiki/Unstructured-Data)
 * [Semi-Structured Data](https://github.com/arjunrarjunr/data_eng/wiki/Semi%E2%80%90Structured-Data)
+* [Properties of Data](https://github.com/arjunrarjunr/data_eng/wiki/Properties-of-Data)
