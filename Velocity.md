@@ -1,9 +1,9 @@
 # Velocity
 ### Definition:  
-Refers to the speed at which data is generated, collected, and processed.  
+Refers to the speed at which new data is generated, collected, and processed. 
 ## Characteristics:  
-* Real-time or near-real-time data processing is often required.  
-* High velocity creates challenges in ensuring timely analytics and decision-making.  
+* High velocity requires real-time or near-real-time processing capabilities
+* Rapid ingestion and processing can be critical for certain applications 
 ## Examples:  
-* Live-streaming platforms generating data in real-time from millions of concurrent users.  
-* IoT sensors monitoring factory equipment and transmitting data every second.
+* Sensor data from IoT devices streaming readings every millisecond.
+* High-frequency trading systems where milliseconds can make a difference in decision-making.
