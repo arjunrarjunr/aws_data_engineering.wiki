@@ -15,3 +15,4 @@
 1. [Vulnerability](https://github.com/arjunrarjunr/data_eng/wiki/Vulnerability)
 # [Data Warehouse](https://github.com/arjunrarjunr/data_eng/wiki/Data-Warehouse)
 # [Data Lake](https://github.com/arjunrarjunr/data_eng/wiki/Data-Lake)
+# [Data Warehouse Vs Data Lake](https://github.com/arjunrarjunr/data_eng/wiki/Data-Warehouse-Vs-Data-Lake)
