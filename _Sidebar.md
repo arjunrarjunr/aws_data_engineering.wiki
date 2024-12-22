@@ -25,3 +25,4 @@
 1. [Transform](https://github.com/arjunrarjunr/data_eng/wiki/Transform)
 1. [Load](https://github.com/arjunrarjunr/data_eng/wiki/Load)
 # [Data Sources](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Sources)
+# [Common Data Formats](https://github.com/arjunrarjunr/data_engineering/wiki/Common-Data-Formats)
