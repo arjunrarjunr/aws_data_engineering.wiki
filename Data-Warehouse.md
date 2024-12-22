@@ -6,8 +6,7 @@ different sources is stored in a structured
 format.
 ## Characteristics:
 * Designed for complex queries and analysis
-* Data is cleaned, transformed, and loaded
-* (ETL process)
+* Data is cleaned, transformed, and loaded (ETL process)
 * Typically uses a star or snowflake schema
 * Optimized for read-heavy operations
 ## Examples:
