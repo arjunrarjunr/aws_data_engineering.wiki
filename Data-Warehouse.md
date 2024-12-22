@@ -13,3 +13,5 @@ format.
 * Amazon Redshift
 * Google BigQuery
 * Microsoft Azure SQL Data Warehouse
+
+![image](https://github.com/user-attachments/assets/77c805de-a61f-427b-8f65-1673c0422e0a)
