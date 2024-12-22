@@ -16,6 +16,7 @@
 # [Data Warehouse Vs Data Lake](https://github.com/arjunrarjunr/data_eng/wiki/Data-Warehouse-Vs-Data-Lake)
 1. [Data Warehouse](https://github.com/arjunrarjunr/data_eng/wiki/Data-Warehouse)
 1. [Data Lake](https://github.com/arjunrarjunr/data_eng/wiki/Data-Lake)
+1. [Data Warehouse Vs Data Lake](https://github.com/arjunrarjunr/data_eng/wiki/Data-Warehouse-Vs-Data-Lake)
 1. [Choosing Warehouse vs. Lake](https://github.com/arjunrarjunr/data_eng/wiki/Choosing-Warehouse-vs.-Lake)
 1. [Data Lakehouse](https://github.com/arjunrarjunr/data_eng/wiki/Data-Lakehouse)
 1. [Data Mesh](https://github.com/arjunrarjunr/data_eng/wiki/Data-Mesh)
