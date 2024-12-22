@@ -1,4 +1,4 @@
-* [Home](https://github.com/arjunrarjunr/data_eng/wiki)
+# [Home](https://github.com/arjunrarjunr/data_eng/wiki)
 # [Types of Data](https://github.com/arjunrarjunr/data_eng/wiki/Types-of-Data)
 1. [Structured Data](https://github.com/arjunrarjunr/data_eng/wiki/Structured-Data)
 1. [Unstructured Data](https://github.com/arjunrarjunr/data_eng/wiki/Unstructured-Data)
