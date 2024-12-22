@@ -1,9 +1,9 @@
 # Variety
 ### Definition:  
-Refers to the diverse types, formats, and sources of data.  
+Refers to the different types, structures, and sources of data.
 ## Characteristics:  
-* Includes structured (databases), semi-structured (XML, JSON), and unstructured (text, video, images) data.  
-* Challenges in integrating and analyzing data from various sources.  
+* Data can be structured, semi-structured, or unstructured
+* Data can come from multiple sources and in various formats
 ## Examples:  
-* Social media data combining text posts, photos, and videos.  
-* Healthcare systems managing patient data, including medical records, X-rays, and wearable device metrics.
+* A business analyzing data from relational databases (structured), emails (unstructured), and JSON logs (semi-structured).
+* Healthcare systems collecting data from electronic medical records, wearable health devices, and patient feedback forms.
