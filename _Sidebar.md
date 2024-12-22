@@ -23,3 +23,4 @@
 # [ETL Pipelines](https://github.com/arjunrarjunr/data_eng/wiki/ETL-Pipelines)
 1. [Extract](https://github.com/arjunrarjunr/data_eng/wiki/Extract)
 1. [Transform](https://github.com/arjunrarjunr/data_eng/wiki/Transform)
+1. [Load](https://github.com/arjunrarjunr/data_eng/wiki/Load)
