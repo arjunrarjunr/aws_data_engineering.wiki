@@ -26,3 +26,7 @@
 1. [Load](https://github.com/arjunrarjunr/data_eng/wiki/Load)
 # [Data Sources](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Sources)
 # [Common Data Formats](https://github.com/arjunrarjunr/data_engineering/wiki/Common-Data-Formats)
+1. [CSV](https://github.com/arjunrarjunr/data_engineering/wiki/CSV)
+2. [JSON](https://github.com/arjunrarjunr/data_engineering/wiki/JSON)
+3. [AVRO](https://github.com/arjunrarjunr/data_engineering/wiki/AVRO)
+4. [PARQUET](https://github.com/arjunrarjunr/data_engineering/wiki/PARQUET)
