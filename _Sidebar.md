@@ -30,3 +30,4 @@
 2. [JSON](https://github.com/arjunrarjunr/data_engineering/wiki/JSON)
 3. [AVRO](https://github.com/arjunrarjunr/data_engineering/wiki/AVRO)
 4. [PARQUET](https://github.com/arjunrarjunr/data_engineering/wiki/PARQUET)
+# [Data Modelling](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Modelling)
