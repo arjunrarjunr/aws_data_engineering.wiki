@@ -31,3 +31,4 @@
 3. [AVRO](https://github.com/arjunrarjunr/data_engineering/wiki/AVRO)
 4. [PARQUET](https://github.com/arjunrarjunr/data_engineering/wiki/PARQUET)
 # [Data Modelling](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Modelling)
+1. [Fact Table Vs Dimension Table](https://github.com/arjunrarjunr/data_engineering/wiki/Fact-Table-Vs-Dimension-Table)
