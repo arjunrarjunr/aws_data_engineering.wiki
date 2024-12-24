@@ -40,3 +40,4 @@
 1. [Data Lineage](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Lineage)
 1. [Schema Evolution](https://github.com/arjunrarjunr/data_engineering/wiki/Schema-Evolution)
 # [Data Attributes](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Attributes)
+1. [Database Performance Optimization](https://github.com/arjunrarjunr/data_engineering/wiki/Database-Performance-Optimization)
