@@ -1,1 +1,1 @@
-* Fact Table Vs Dimension Table
+* [Fact Table Vs Dimension Table](https://github.com/arjunrarjunr/data_engineering/wiki/Fact-Table-Vs-Dimension-Table)
