@@ -34,5 +34,6 @@
 1. [Fact Table Vs Dimension Table](https://github.com/arjunrarjunr/data_engineering/wiki/Fact-Table-Vs-Dimension-Table)
 1. [Snowflake Schema vs Star Schema](https://github.com/arjunrarjunr/data_engineering/wiki/Snowflake-Schema-vs-Star-Schema)
 1. [Normalized vs Denormalized Data](https://github.com/arjunrarjunr/data_engineering/wiki/Normalized-vs-Denormalized-Data)
+1. [Data Normalization in Database Design](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Normalization-in-Database-Design)
 1. [Slowly Changing Dimensions (SCD)](https://github.com/arjunrarjunr/data_engineering/wiki/Slowly-Changing-Dimensions-(SCD))
 1. [ERD (Entity‐Relationship Diagram)](https://github.com/arjunrarjunr/data_engineering/wiki/ERD-(Entity%E2%80%90Relationship-Diagram))
