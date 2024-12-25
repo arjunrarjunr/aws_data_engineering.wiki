@@ -57,6 +57,9 @@ In probability sampling, every member of the population has a known and non-zero
   - Useful for large, complex populations.
 - **Cons**:
   - Higher risk of sampling error compared to simpler methods.
+---
+
+![image](https://github.com/user-attachments/assets/f6e20c0b-0755-411e-8ef3-2c4f181fe529)
 
 ---
 
@@ -103,6 +106,10 @@ In non-probability sampling, not all members of the population have a chance of 
 - **Cons**:
   - Prone to bias as participants are not independent.
   - Lack of generalizability.
+
+---
+
+![image](https://github.com/user-attachments/assets/a5a6cb4e-b68c-4688-a359-724929540ac1)
 
 ---
 
