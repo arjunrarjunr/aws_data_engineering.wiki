@@ -41,3 +41,4 @@
 1. [Schema Evolution](https://github.com/arjunrarjunr/data_engineering/wiki/Schema-Evolution)
 # [Data Attributes](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Attributes)
 1. [Database Performance Optimization](https://github.com/arjunrarjunr/data_engineering/wiki/Database-Performance-Optimization)
+1. [Population and Sample](https://github.com/arjunrarjunr/data_engineering/wiki/Population-and-Sample)
