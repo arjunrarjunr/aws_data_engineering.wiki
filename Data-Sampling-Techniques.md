@@ -4,6 +4,8 @@
 Data sampling techniques are methods used to select a subset of data from a larger dataset for analysis. They are essential when working with large datasets, as analyzing the entire dataset can be time-consuming or resource-intensive. Below are the most commonly used data sampling techniques, categorized into **probability sampling** and **non-probability sampling**:
 
 ---
+![image](https://github.com/user-attachments/assets/e933c43a-7cd9-463b-b751-191edb9c02b8)
+
 
 ## **1. Probability Sampling**
 
