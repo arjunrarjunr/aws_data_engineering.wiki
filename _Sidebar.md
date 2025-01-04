@@ -48,3 +48,4 @@
 # [S3](https://github.com/arjunrarjunr/aws_data_engineering/wiki/S3)
 1. [Use Cases](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Amazon-S3-Use-cases)
 1. [Buckets](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Buckets)
+1. [Objects](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Objects)
