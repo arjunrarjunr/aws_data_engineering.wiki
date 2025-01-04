@@ -1,1 +1,6 @@
-* Database Performance Optimization
+# [Data Attributes](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Attributes)
+1. [Database Performance Optimization](https://github.com/arjunrarjunr/data_engineering/wiki/Database-Performance-Optimization)
+1. [Population and Sample](https://github.com/arjunrarjunr/data_engineering/wiki/Population-and-Sample)
+1. [Data Sampling Techniques](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Sampling-Techniques)
+1. [Data Skew Mechanisms](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Skew-Mechanisms)
+1. [Data Validation and Profiling](https://github.com/arjunrarjunr/data_engineering/wiki/Data-Validation-and-Profiling)
