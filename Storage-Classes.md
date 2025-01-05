@@ -61,3 +61,8 @@ Storing secondary backup copies of on-premises data, or data you can recreate
 * **Archive Instant Access tier (automatic):** objects not accessed for 90 days
 * **Archive Access tier (optional):** configurable from 90 days to 700+ days
 * **Deep Archive Access tier (optional):** config. from 180 days to 700+ days
+
+## COMPARISION
+![image](https://github.com/user-attachments/assets/1f4ce62a-7799-424b-a8ac-01fa1f3a8ac2)
+## PRICING
+![image](https://github.com/user-attachments/assets/963aba16-7ccf-4ed2-8971-5f5bda62e67d)
