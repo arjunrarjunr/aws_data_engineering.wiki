@@ -32,3 +32,20 @@
 * 99.5% Availability
 ### Use Cases: 
 Storing secondary backup copies of on-premises data, or data you can recreate
+• Low-cost object storage meant for archiving / backup
+• Pricing: price for storage + object retrieval cost
+## Amazon S3 Glacier Instant Retrieval
+* Low-cost object storage meant for archiving / backup
+* Pricing: price for storage + object retrieval cost
+* Millisecond retrieval, great for data accessed once a quarter
+* Minimum storage duration of 90 days
+## Amazon S3 Glacier Flexible Retrieval (formerly Amazon S3 Glacier):
+* Low-cost object storage meant for archiving / backup
+* Pricing: price for storage + object retrieval cost
+* Expedited (1 to 5 minutes), Standard (3 to 5 hours), Bulk (5 to 12 hours) – free
+* Minimum storage duration of 90 days
+## Amazon S3 Glacier Deep Archive – for long term storage:
+* Low-cost object storage meant for archiving / backup
+* Pricing: price for storage + object retrieval cost
+* Standard (12 hours), Bulk (48 hours)
+* Minimum storage duration of 180 days
