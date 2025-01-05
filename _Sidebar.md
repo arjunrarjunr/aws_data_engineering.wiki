@@ -51,3 +51,4 @@
 1. [Objects](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Objects)
 1. [Security](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Security)
 1. [Bucket Policies](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Bucket-Policies)
+1. [Replication](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Replication)
