@@ -56,3 +56,4 @@
 1. [Durability and Availability](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Durability-and-Availability)
 1. [Moving Between Storage Classes](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Moving-between-Storage)
 1. [Life Cycle Rules](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Lifecycle-Rules)
+1. [S3 Event Notifications](https://github.com/arjunrarjunr/aws_data_engineering/wiki/S3-Event-Notifications)
