@@ -59,3 +59,4 @@
 1. [S3 Event Notifications](https://github.com/arjunrarjunr/aws_data_engineering/wiki/S3-Event-Notifications)
 1. [Baseline Performance](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Baseline-Performance)
 1. [Performance Boost Techniques](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Performance-Boost-Techniques)
+1. [Object Encryption](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Object-Encryption)
