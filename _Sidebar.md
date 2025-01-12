@@ -62,3 +62,4 @@
 1. [Object Encryption](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Object-Encryption)
 1. [S3 Access Points](https://github.com/arjunrarjunr/aws_data_engineering/wiki/S3-Access-Points)
 1. [S3 Object Lambda](https://github.com/arjunrarjunr/aws_data_engineering/wiki/S3-Object-Lambda)
+# [Amazon EC2](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Amazon-EC2)
