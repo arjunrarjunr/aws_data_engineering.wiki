@@ -71,3 +71,4 @@
     1. [Storage Optimized](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Storage-Optimized)
     1. [Accelerated Computing](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Accelerated-Computing)
     1. [HPC Optimized](https://github.com/arjunrarjunr/aws_data_engineering/wiki/High-performance-computing)
+1. [Security Groups](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Security-Groups)
