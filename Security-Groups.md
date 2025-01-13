@@ -21,3 +21,5 @@
 > * If your application gives a “connection refused“ error, then it’s an application error or it’s not launched
 > * All inbound traffic is blocked by default
 > * All outbound traffic is authorised by default
+
+![image](https://github.com/user-attachments/assets/238ef9f3-4340-4754-a346-d69a0a99820f)
