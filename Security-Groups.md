@@ -23,3 +23,11 @@
 > * All outbound traffic is authorised by default
 
 ![image](https://github.com/user-attachments/assets/238ef9f3-4340-4754-a346-d69a0a99820f)
+
+## Classic Ports to know
+* 22 = SSH (Secure Shell) - log into a Linux instance
+* 21 = FTP (File Transfer Protocol) – upload files into a file share
+* 22 = SFTP (Secure File Transfer Protocol) – upload files using SSH
+* 80 = HTTP – access unsecured websites
+* 443 = HTTPS – access secured websites
+* 3389 = RDP (Remote Desktop Protocol) – log into a Windows instance
