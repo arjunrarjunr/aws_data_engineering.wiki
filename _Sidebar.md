@@ -64,4 +64,4 @@
 1. [S3 Object Lambda](https://github.com/arjunrarjunr/aws_data_engineering/wiki/S3-Object-Lambda)
 # [Amazon EC2](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Amazon-EC2)
 1. [EC2 User Data](https://github.com/arjunrarjunr/aws_data_engineering/wiki/EC2-User-Data)
-1. EC2 Instance Types - Overview
+1. [EC2 Instance Types - Overview](https://github.com/arjunrarjunr/aws_data_engineering/wiki/EC2-Instance-Types-%E2%80%90-Overview)
