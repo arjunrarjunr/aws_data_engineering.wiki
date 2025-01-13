@@ -68,6 +68,6 @@
     1. [General Purpose](https://github.com/arjunrarjunr/aws_data_engineering/wiki/General-Purpose)
     1. [Compute Optimized](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Compute-Optimized-instances)
     1. [Memory Optimized](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Memory-Optimized)
-    1. Storage Optimized
+    1. [Storage Optimized](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Storage-Optimized)
     1. [Accelerated Computing](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Accelerated-Computing)
     1. HPC Optimized
