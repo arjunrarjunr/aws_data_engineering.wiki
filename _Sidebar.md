@@ -65,9 +65,9 @@
 # [Amazon EC2](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Amazon-EC2)
 1. [EC2 User Data](https://github.com/arjunrarjunr/aws_data_engineering/wiki/EC2-User-Data)
 1. [EC2 Instance Types - Overview](https://github.com/arjunrarjunr/aws_data_engineering/wiki/EC2-Instance-Types-%E2%80%90-Overview)
-    1. General Purpose
-    1. Compute Optimized
-    1. Memory Optimized
+    1. [General Purpose](https://github.com/arjunrarjunr/aws_data_engineering/wiki/General-Purpose)
+    1. [Compute Optimized](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Compute-Optimized-instances)
+    1. [Memory Optimized](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Memory-Optimized)
     1. Accelerated Computing
     1. Storage Optimized
     1. HPC Optimized
