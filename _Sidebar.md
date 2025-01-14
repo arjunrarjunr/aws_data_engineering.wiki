@@ -73,3 +73,4 @@
     1. [HPC Optimized](https://github.com/arjunrarjunr/aws_data_engineering/wiki/High-performance-computing)
 1. [Security Groups](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Security-Groups)
 1. [EC2 Instance Connect](https://github.com/arjunrarjunr/aws_data_engineering/wiki/EC2-Instance-Connect)
+1. [EC2 Instances Purchasing Options](https://github.com/arjunrarjunr/aws_data_engineering/wiki/EC2-Instances-Purchasing-Options)
