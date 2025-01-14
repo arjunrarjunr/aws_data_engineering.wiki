@@ -75,3 +75,4 @@
 1. [EC2 Instance Connect](https://github.com/arjunrarjunr/aws_data_engineering/wiki/EC2-Instance-Connect)
 1. [EC2 Instances Purchasing Options](https://github.com/arjunrarjunr/aws_data_engineering/wiki/EC2-Instances-Purchasing-Options)
 1. [AWS charges for IPv4 addresses](https://github.com/arjunrarjunr/aws_data_engineering/wiki/AWS-charges-for-IPv4-addresses)
+1. [Scalability & High Availability](https://github.com/arjunrarjunr/aws_data_engineering/wiki/Scalability-&-High-Availability)
