@@ -1,4 +1,16 @@
 # Welcome to the AWS Data Engineering wiki!
+**Data engineering** is the field of designing, building, and maintaining the systems and infrastructure that enable the collection, storage, processing, and analysis of large volumes of data.
+
+It involves tasks such as:
+
+* **Data ingestion**: Collecting data from various sources (e.g., APIs, databases, logs).
+* **Data transformation**: Cleaning, structuring, and converting data into usable formats.
+* **Data storage**: Designing efficient data storage solutions using databases, data lakes, or warehouses.
+* **Data pipeline development**: Building automated workflows to move data reliably and efficiently.
+* **Performance optimization**: Ensuring data systems are scalable, fault-tolerant, and performant.
+* **Collaboration**: Working with data scientists, analysts, and software engineers to ensure data is accessible and usable.
+
+Data engineering plays a critical role in enabling organizations to leverage data for decision-making, analytics, and machine learning.
 
 # [Home](https://github.com/arjunrarjunr/data_eng/wiki)
 # [Types of Data](https://github.com/arjunrarjunr/data_eng/wiki/Types-of-Data)
