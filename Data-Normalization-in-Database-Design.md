@@ -248,11 +248,11 @@ DKNF is the highest level of normalization but is rarely used in practice, as ac
 
 | Normal Form | Requirements                                                                 |
 |-------------|-------------------------------------------------------------------------------|
-| **1NF**     | Eliminate repeating groups; ensure atomicity of data.                        |
-| **2NF**     | Eliminate partial dependencies (non-key attributes depend on the entire key).|
-| **3NF**     | Eliminate transitive dependencies (non-key attributes depend on other non-key attributes). |
-| **BCNF**    | Every determinant must be a candidate key.                                  |
-| **4NF**     | Eliminate multi-valued dependencies (MVDs).                                   |
+| **1NF**     | Every record is unique, Every cell contains a single value.                        |
+| **2NF**     | Every non-candidate-key attribute must depend on the whole candidate key (no partial dependencies).|
+| **3NF**     | There are no transitive functional dependencies (non-key attributes depend on other non-key attributes). |
+| **BCNF**    | Every non-trivial functional dependency is itself a key.                                  |
+| **4NF**     | Every non-trivial functional and multivalued functional dependency begins with a superkey.                     |
 | **5NF**     | Eliminate join dependencies.                                                 |
 | **DKNF**    | Eliminate all constraints that aren’t logical consequences of domain and key constraints. |
 
