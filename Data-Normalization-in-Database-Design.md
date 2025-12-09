@@ -253,7 +253,8 @@ DKNF is the highest level of normalization but is rarely used in practice, as ac
 | **3NF**     | There are no transitive functional dependencies (non-key attributes depend on other non-key attributes). |
 | **BCNF**    | Every non-trivial functional dependency is itself a key.                                  |
 | **4NF**     | Every non-trivial functional and multivalued functional dependency begins with a superkey.                     |
-| **5NF**     | Eliminate join dependencies.                                                 |
-| **DKNF**    | Eliminate all constraints that aren’t logical consequences of domain and key constraints. |
+| **5NF**     | Tables can not be decomposed further without loss of data.                         |
+| **DKNF**    | Domain constraints do not exist in any table. |
+| **6NF**     | Every table contains a primary key and, at most, one attribute.                         |
 
 Normalization helps in creating efficient, scalable databases that minimize redundancy, update anomalies, and ensure data integrity.
