@@ -1,10 +1,10 @@
 # ✅ TCS Offboarding Checklist
 
 ## Milestone 01 – Before Date of Release
-- [ ] **Plan Your Transition**
-  - [ ] Update contact details in Ultimatix (mobile, alternate phone, personal email, present & permanent address).
-  - [ ] Email key documents (appointment letter, compensation letter, PF/SA statements, pay slips, Form 16, etc.) to personal email via *My Documents*.
-  - [ ] Raise and get approval for pending claims (travel, conveyance, GEMS balance, etc.).
+- [X] **Plan Your Transition**
+  - [X] Update contact details in Ultimatix (mobile, alternate phone, personal email, present & permanent address).
+  - [X] Email key documents (appointment letter, compensation letter, PF/SA statements, pay slips, Form 16, etc.) to personal email via *My Documents*.
+  - [X] Raise and get approval for pending claims (travel, conveyance, GEMS balance, etc.).
 
 - [ ] **Complete Prerequisites for Full & Final Settlement (FFS)**
   - [ ] **Departmental Clearances**
